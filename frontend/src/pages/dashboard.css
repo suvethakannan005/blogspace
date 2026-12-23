@@ -1,0 +1,249 @@
+.dashboard-page {
+  min-height: calc(100vh - 70px);
+  background: var(--cream);
+  padding: 30px 7%;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.dashboard-header p {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.dashboard-header button,
+.empty-dashboard button {
+  background: var(--navy);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: white;
+  padding: 18px 22px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h3 {
+  color: var(--gray);
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.stat-card h2 {
+  color: var(--navy);
+  font-size: 27px;
+}
+
+.dashboard-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.dashboard-controls input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.dashboard-controls select {
+  width: 200px;
+  height: 42px;
+  padding: 8px 13px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dashboard-controls input:focus,
+.dashboard-controls select:focus {
+  border-color: var(--navy);
+}
+
+.dashboard-message {
+  background: #e8f0e8;
+  color: #155724;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.dashboard-status {
+  text-align: center;
+  color: var(--gray);
+  padding: 30px;
+}
+
+.empty-dashboard {
+  text-align: center;
+  background: white;
+  padding: 50px 20px;
+  border-radius: 10px;
+}
+
+.empty-dashboard h2 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.empty-dashboard p {
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dashboard-blog-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.dashboard-blog-card:hover {
+  transform: translateY(-4px);
+}
+
+.dashboard-blog-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.dashboard-blog-content {
+  padding: 18px;
+}
+
+.dashboard-blog-content > span {
+  display: inline-block;
+  color: var(--light-navy);
+  background: #edf2f7;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.dashboard-blog-content h2 {
+  color: var(--navy);
+  font-size: 19px;
+  margin-bottom: 10px;
+  word-break: break-word;
+}
+
+.dashboard-blog-content p {
+  color: var(--gray);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  word-break: break-word;
+}
+
+.dashboard-blog-info {
+  display: flex;
+  gap: 18px;
+  color: var(--gray);
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.dashboard-actions button {
+  flex: 1;
+  padding: 8px 5px;
+  border: none;
+  border-radius: 5px;
+  background: var(--navy);
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.dashboard-actions button:hover,
+.dashboard-header button:hover,
+.empty-dashboard button:hover {
+  background: var(--light-navy);
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-page {
+    padding: 20px 5%;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 25px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dashboard-controls {
+    gap: 8px;
+  }
+
+  .dashboard-controls select {
+    width: 110px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

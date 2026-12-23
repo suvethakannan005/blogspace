@@ -1,0 +1,55 @@
+.blog-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.blog-card-content {
+  padding: 20px;
+}
+
+.blog-category {
+  color: #294C70;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.blog-card h3 {
+  color: #142D4E;
+  margin: 12px 0;
+}
+
+.blog-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.blog-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.blog-card-bottom button {
+  background: #142D4E;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}

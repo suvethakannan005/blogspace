@@ -1,0 +1,141 @@
+.home-page {
+  min-height: 100vh;
+  background: #F5F0E8;
+}
+
+.home-hero {
+  background: #142D4E;
+  display: flex;
+  align-items: center;
+  padding: 20px 9%;
+  height: 370px;
+  min-height: 370px;
+  box-sizing: border-box;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+.hero-small-text {
+  color: #F5D7A1;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: 48px;
+  line-height: 1.2;
+  margin: 16px 0;
+}
+
+.hero-content p {
+  color: #d5dce5;
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+.hero-content button {
+  background: #F5F0E8;
+  color: #142D4E;
+  border: none;
+  padding: 13px 25px;
+  margin-top: 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.home-content {
+  padding: 15px 8%;
+}
+
+.home-heading h2,
+.latest-heading h2 {
+  color: #142D4E;
+  font-size: 27px;
+}
+
+.home-heading p {
+  color: #777;
+}
+
+.home-search {
+  width: 100%;
+  padding: 15px;
+  margin: 25px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.home-content h3 {
+  color: #142D4E;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0 30px;
+}
+.category-list button {
+  padding: 10px 20px;
+  background: white;
+  color: #142D4E;
+  border: 1px solid #142D4E;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.category-list button.selected {
+  background: #142D4E;
+  color: white;
+}
+
+.latest-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.latest-heading span {
+  color: #777;
+}
+
+.home-blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.no-blogs {
+  text-align: center;
+  padding: 50px;
+  background: white;
+  border-radius: 10px;
+  color: #777;
+}
+
+.no-blogs h3 {
+  color: #142D4E;
+}
+
+@media(max-width: 650px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .home-content {
+    padding: 30px 8%;
+  }
+
+  .home-hero {
+  height: 330px;
+  min-height: 330px;
+  padding: 25px 6%;
+}
+}

@@ -1,0 +1,158 @@
+.edit-blog-page {
+  min-height: calc(100vh - 70px);
+  background: var(--cream);
+  padding: 5px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.edit-blog-container {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  background: white;
+  padding: 12px 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.edit-blog-heading {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.edit-blog-heading h1 {
+  color: var(--navy);
+  font-size: 24px;
+  margin-bottom: 3px;
+}
+
+.edit-blog-heading p {
+  color: var(--gray);
+  font-size: 13px;
+  margin: 0;
+}
+
+.edit-blog-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.edit-blog-form label {
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 13px;
+  margin: 6px 0 3px;
+}
+
+.edit-blog-form input,
+.edit-blog-form select,
+.edit-blog-form textarea {
+  width: 100%;
+  padding: 7px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  font-family: inherit;
+  background: white;
+  color: var(--text);
+}
+
+.edit-blog-form input,
+.edit-blog-form select {
+  height: 35px;
+}
+
+.edit-blog-form select {
+  display: block;
+  cursor: pointer;
+}
+
+.edit-blog-form input:focus,
+.edit-blog-form select:focus,
+.edit-blog-form textarea:focus {
+  border-color: var(--navy);
+}
+
+.edit-blog-form textarea {
+  height: 85px;
+  min-height: 85px;
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.edit-blog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.edit-blog-buttons button {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--navy);
+  color: white;
+  cursor: pointer;
+}
+
+.edit-blog-buttons .edit-cancel-btn {
+  background: #e5e5e5;
+  color: var(--text);
+}
+
+.edit-blog-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.edit-message {
+  margin-top: 8px;
+  padding: 8px;
+  text-align: center;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.edit-message.success {
+  color: #155724;
+  background: #d4edda;
+}
+
+.edit-message.error {
+  color: #721c24;
+  background: #f8d7da;
+}
+
+.edit-status {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--navy);
+}
+
+@media (max-width: 600px) {
+  .edit-blog-page {
+    padding: 10px;
+  }
+
+  .edit-blog-container {
+    padding: 15px;
+  }
+
+  .edit-blog-heading h1 {
+    font-size: 23px;
+  }
+
+  .edit-blog-buttons {
+    flex-direction: column;
+  }
+
+  .edit-blog-buttons button {
+    width: 100%;
+  }
+}
